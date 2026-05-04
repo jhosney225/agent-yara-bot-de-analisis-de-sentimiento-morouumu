@@ -1,0 +1,6 @@
+{
+  "name": "agent-yara-bot-de-analisis-de-sentimiento-morouumu",
+  "version": "1.0.0",
+  "description": "Proyecto de Yara [Gen12]: bot de analisis de sentimiento de noticias financieras",
+  "main": "index.js"
+}
